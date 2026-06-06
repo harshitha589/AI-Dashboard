@@ -1,4 +1,3 @@
-AI-Dashboard
 # Global Happiness Insights Dashboard (2023)
 
 ## Project Overview
@@ -75,6 +74,7 @@ The dataset contains information related to:
 
 * Important insights obtained from the dataset
 
+
 ## Technologies Used
 
 * Python
@@ -85,6 +85,7 @@ The dataset contains information related to:
 
 ## Project Structure
 
+```text
 AI_Dashboard/
 │
 ├── ai_dashboard_app.py
@@ -93,12 +94,15 @@ AI_Dashboard/
 ├── requirements.txt
 ├── README.md
 └── screenshots/
+```
 
 ## Installation
 
 Install the required libraries using:
 
+```bash
 pip install -r requirements.txt
+```
 
 ## How to Run the Project
 
@@ -108,7 +112,9 @@ Navigate to the project folder.
 
 ### Step 2: Run the Dashboard
 
+```bash
 python -m streamlit run ai_dashboard_app.py
+```
 
 ### Step 3: Open the Dashboard
 
